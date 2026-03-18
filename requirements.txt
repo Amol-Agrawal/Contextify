@@ -1,0 +1,10 @@
+streamlit
+PyPDF2
+google-generativeai
+langchain
+langchain-community
+langchain-google-genai
+langchain-pinecone
+langchain-huggingface
+sentence-transformers
+python-dotenv
