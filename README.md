@@ -1,6 +1,6 @@
 # Contextify 
 
-This repository hosts the implementation of ReviewRush: A Multi-PDF query system, designed to enable interactive querying and analysis of research documents using Retrieval-Augmented Generation (RAG). 
+This repository hosts the implementation of Contextify: A Multi-PDF query system, designed to enable interactive querying and analysis of research documents using Retrieval-Augmented Generation (RAG). 
 
 
 
