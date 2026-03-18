@@ -18,5 +18,4 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ---
 
-Feel free to reach out with any questions or feedback. Happy querying!
 
